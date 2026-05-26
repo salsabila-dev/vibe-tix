@@ -1,0 +1,65 @@
+<<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>VibeTix - User</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🎵 VibeTix Concert</h1>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="admin.html">Admin</a>
+  <a href="login.html">Login</a>
+</nav>
+
+<hr>
+
+<h2>Daftar Konser</h2>
+
+<div class="card">
+  <h3>Summer Music Fest</h3>
+  <p>Jakarta - 20 Juni 2026</p>
+  <p>Rp450.000</p>
+
+  <button onclick="buy('Summer Music Fest')">
+    Buy Ticket
+  </button>
+</div>
+
+<div class="card">
+  <h3>Galaxy EDM Night</h3>
+  <p>Surabaya - 28 Juni 2026</p>
+  <p>Rp500.000</p>
+
+  <button onclick="buy('Galaxy EDM Night')">
+    Buy Ticket
+  </button>
+</div>
+
+<hr>
+
+<h2>Form Booking</h2>
+
+<form onsubmit="booking(event)">
+
+  <input type="text" id="name" placeholder="Nama" required><br><br>
+  <input type="email" id="email" placeholder="Email" required><br><br>
+
+  <select id="ticket" required>
+    <option>VIP</option>
+    <option>Festival</option>
+    <option>Regular</option>
+  </select><br><br>
+
+  <button type="submit">Checkout</button>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
